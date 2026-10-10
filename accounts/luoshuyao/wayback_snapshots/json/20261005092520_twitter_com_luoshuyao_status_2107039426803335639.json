@@ -1,0 +1,254 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1476546742577504265",
+    "conversation_id": "2107035697664385157",
+    "created_at": "2026-10-05T09:25:20.000Z",
+    "display_text_range": [
+      12,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T10:25:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107039426803335639"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2037596449936936961",
+          "start": 0,
+          "username": "nnn2829301"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107039426803335639",
+    "in_reply_to_user_id": "2037596449936936961",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107038399425343572",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@nnn2829301 我也觉得，但是也会有私信聊的。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1476546742577504265",
+        "conversation_id": "2107035697664385157",
+        "created_at": "2026-10-05T09:25:20.000Z",
+        "display_text_range": [
+          12,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T10:25:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107039426803335639"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2037596449936936961",
+              "start": 0,
+              "username": "nnn2829301"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107039426803335639",
+        "in_reply_to_user_id": "2037596449936936961",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107038399425343572",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nnn2829301 我也觉得，但是也会有私信聊的。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2037596449936936961",
+        "conversation_id": "2107035697664385157",
+        "created_at": "2026-10-05T09:21:15.000Z",
+        "display_text_range": [
+          11,
+          88
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T10:21:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107038399425343572"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1476546742577504265",
+              "start": 0,
+              "username": "luoshuyao"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107038399425343572",
+        "in_reply_to_user_id": "1476546742577504265",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107035697664385157",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@luoshuyao 我经常对喜欢的人关注评论点赞已经是互动了……没特别的事非必要不会发私信的，深怕打扰别人而且本人又没什么有趣的话题能聊😂于是疑惑大家都是直接发私信开始聊吗😂"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-12-30T13:32:40.000Z",
+        "description": "你知道，有些鸟儿是注定不会被关在牢笼里的，它们的每一片羽毛都闪耀着自由的光辉\n提问箱：https://t.co/dIkwTmjXqR",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/luoshuyao",
+                "end": 66,
+                "expanded_url": "https://ngl.link/luoshuyao",
+                "start": 43,
+                "url": "https://t.co/dIkwTmjXqR"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/luoshuyao",
+                "end": 23,
+                "expanded_url": "https://ngl.link/luoshuyao",
+                "start": 0,
+                "url": "https://t.co/dIkwTmjXqR"
+              }
+            ]
+          }
+        },
+        "id": "1476546742577504265",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107039426803335639",
+        "name": "洛书瑶",
+        "pinned_tweet_id": "2081355076611068334",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1476546742577504265/1785074775",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076809632237125632/jlUlYtd9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1130,
+          "following_count": 276,
+          "like_count": 23660,
+          "listed_count": 3,
+          "media_count": 718,
+          "tweet_count": 6360
+        },
+        "url": "https://t.co/dIkwTmjXqR",
+        "username": "luoshuyao",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-27T18:23:54.000Z",
+        "description": "@nn256257 被封\n\n碎碎念之地。键政请远离。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 9,
+                "start": 0,
+                "username": "nn256257"
+              }
+            ]
+          }
+        },
+        "id": "2037596449936936961",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107038399425343572",
+        "name": "nn256之二",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2037596449936936961/1791137328",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2085856272902184960/cTXtwPaE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10,
+          "following_count": 82,
+          "like_count": 2659,
+          "listed_count": 0,
+          "media_count": 38,
+          "tweet_count": 678
+        },
+        "url": "",
+        "username": "nnn2829301",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

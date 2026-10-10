@@ -1,0 +1,269 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1476546742577504265",
+    "conversation_id": "2106954446634922264",
+    "created_at": "2026-10-05T03:57:58.000Z",
+    "display_text_range": [
+      0,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T04:57:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106957040975520106"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2106957040975520106",
+    "in_reply_to_user_id": "1476546742577504265",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106954446634922264",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "总之就是机器故障，昨天我休假的时候就出问题了，今天我回来上班直接用不了。"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2468,
+        "media_key": "3_2106953769040973824",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT1nSjHbkAAHq6H.jpg",
+        "width": 2468
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2106953894081499136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT1nZ07akAABoP6.jpg",
+        "width": 3072
+      },
+      {
+        "height": 3072,
+        "media_key": "3_2106953847336058880",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT1nXGybwAAPjO5.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1476546742577504265",
+        "conversation_id": "2106954446634922264",
+        "created_at": "2026-10-05T03:57:58.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T04:57:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106957040975520106"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2106957040975520106",
+        "in_reply_to_user_id": "1476546742577504265",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106954446634922264",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "总之就是机器故障，昨天我休假的时候就出问题了，今天我回来上班直接用不了。"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106953769040973824",
+            "3_2106953894081499136",
+            "3_2106953847336058880"
+          ]
+        },
+        "author_id": "1476546742577504265",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2106954446634922264",
+        "created_at": "2026-10-05T03:47:40.000Z",
+        "display_text_range": [
+          0,
+          85
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T04:47:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106954446634922264"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/wLEELQzWdj",
+              "end": 109,
+              "expanded_url": "https://x.com/luoshuyao/status/2106954446634922264/photo/1",
+              "media_key": "3_2106953769040973824",
+              "start": 86,
+              "url": "https://t.co/wLEELQzWdj"
+            },
+            {
+              "display_url": "pic.x.com/wLEELQzWdj",
+              "end": 109,
+              "expanded_url": "https://x.com/luoshuyao/status/2106954446634922264/photo/1",
+              "media_key": "3_2106953894081499136",
+              "start": 86,
+              "url": "https://t.co/wLEELQzWdj"
+            },
+            {
+              "display_url": "pic.x.com/wLEELQzWdj",
+              "end": 109,
+              "expanded_url": "https://x.com/luoshuyao/status/2106954446634922264/photo/1",
+              "media_key": "3_2106953847336058880",
+              "start": 86,
+              "url": "https://t.co/wLEELQzWdj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106954446634922264",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2106953769040973824"
+          },
+          {
+            "media_key": "3_2106953894081499136"
+          },
+          {
+            "media_key": "3_2106953847336058880"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 22,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "总是在我休完假回来上班的时候出问题，这也是一种运气吗？\n五点下班可能要拖到八点了，一上午就做了两个手工制作的产品。这个产品叫女王卷，我也不知道为什么叫这个名字，反正会做。 https://t.co/wLEELQzWdj"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-12-30T13:32:40.000Z",
+        "description": "你知道，有些鸟儿是注定不会被关在牢笼里的，它们的每一片羽毛都闪耀着自由的光辉\n提问箱：https://t.co/dIkwTmjXqR",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/luoshuyao",
+                "end": 66,
+                "expanded_url": "https://ngl.link/luoshuyao",
+                "start": 43,
+                "url": "https://t.co/dIkwTmjXqR"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/luoshuyao",
+                "end": 23,
+                "expanded_url": "https://ngl.link/luoshuyao",
+                "start": 0,
+                "url": "https://t.co/dIkwTmjXqR"
+              }
+            ]
+          }
+        },
+        "id": "1476546742577504265",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2106957040975520106",
+        "name": "洛书瑶",
+        "pinned_tweet_id": "2081355076611068334",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1476546742577504265/1785074775",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076809632237125632/jlUlYtd9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1131,
+          "following_count": 275,
+          "like_count": 23634,
+          "listed_count": 3,
+          "media_count": 718,
+          "tweet_count": 6352
+        },
+        "url": "https://t.co/dIkwTmjXqR",
+        "username": "luoshuyao",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1476546742577504265",
+    "conversation_id": "2102073268136276139",
+    "created_at": "2026-09-21T16:31:36.000Z",
+    "display_text_range": [
+      0,
+      137
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-21T17:31:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2102073268136276139"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2102073268136276139",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "9月21日，天气：晴\n很想赖床，但还是在上班前半个小时艰难的爬了起来。我已经有20天没有上班了，不过工作内容还是没有生疏，给我的感觉就像前几天还在上班一样。因为我之前的工作内容是徒弟在做，所以今天上午在熟悉另外一个工作任务，如果把这个熟练的话我们组的工作就有80%我都会了。\n玩了20天，但是一回来上班我还是可以马上进入状态，上班时间都在工作，没有看手机。现在的工作量都特别少，五点就可以下班。可能是在主销月饼，所以才减少了其他产品的产量。如果是这样的话，其实也下不了几次五点了。\n不知道是因为太累了还是昨天没有睡好，下班回来五点多就睡着了，一直睡到八点多才醒。又要开始这样千篇一律的生活了。"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "9月21日，天气：晴\n很想赖床，但还是在上班前半个小时艰难的爬了起来。我已经有20天没有上班了，不过工作内容还是没有生疏，给我的感觉就像前几天还在上班一样。因为我之前的工作内容是徒弟在做，所以今天上午在熟悉另外一个工作任务，如果把这个熟练的话我们组的工作就有80%我都会了。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1476546742577504265",
+        "conversation_id": "2102073268136276139",
+        "created_at": "2026-09-21T16:31:36.000Z",
+        "display_text_range": [
+          0,
+          137
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-21T17:31:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2102073268136276139"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2102073268136276139",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "9月21日，天气：晴\n很想赖床，但还是在上班前半个小时艰难的爬了起来。我已经有20天没有上班了，不过工作内容还是没有生疏，给我的感觉就像前几天还在上班一样。因为我之前的工作内容是徒弟在做，所以今天上午在熟悉另外一个工作任务，如果把这个熟练的话我们组的工作就有80%我都会了。\n玩了20天，但是一回来上班我还是可以马上进入状态，上班时间都在工作，没有看手机。现在的工作量都特别少，五点就可以下班。可能是在主销月饼，所以才减少了其他产品的产量。如果是这样的话，其实也下不了几次五点了。\n不知道是因为太累了还是昨天没有睡好，下班回来五点多就睡着了，一直睡到八点多才醒。又要开始这样千篇一律的生活了。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "9月21日，天气：晴\n很想赖床，但还是在上班前半个小时艰难的爬了起来。我已经有20天没有上班了，不过工作内容还是没有生疏，给我的感觉就像前几天还在上班一样。因为我之前的工作内容是徒弟在做，所以今天上午在熟悉另外一个工作任务，如果把这个熟练的话我们组的工作就有80%我都会了。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-12-30T13:32:40.000Z",
+        "description": "你知道，有些鸟儿是注定不会被关在牢笼里的，它们的每一片羽毛都闪耀着自由的光辉\n提问箱：https://t.co/dIkwTmjXqR",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/luoshuyao",
+                "end": 66,
+                "expanded_url": "https://ngl.link/luoshuyao",
+                "start": 43,
+                "url": "https://t.co/dIkwTmjXqR"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/luoshuyao",
+                "end": 23,
+                "expanded_url": "https://ngl.link/luoshuyao",
+                "start": 0,
+                "url": "https://t.co/dIkwTmjXqR"
+              }
+            ]
+          }
+        },
+        "id": "1476546742577504265",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2102073268136276139",
+        "name": "洛书瑶",
+        "pinned_tweet_id": "2081355076611068334",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1476546742577504265/1785074775",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076809632237125632/jlUlYtd9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1139,
+          "following_count": 275,
+          "like_count": 23362,
+          "listed_count": 3,
+          "media_count": 708,
+          "tweet_count": 6252
+        },
+        "url": "https://t.co/dIkwTmjXqR",
+        "username": "luoshuyao",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,307 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107530267888160768",
+        "3_2107530267892305920",
+        "3_2107530268542472192",
+        "3_2107530267888111616"
+      ]
+    },
+    "author_id": "1476546742577504265",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2107530674408497496",
+    "created_at": "2026-10-06T17:57:23.000Z",
+    "display_text_range": [
+      0,
+      65
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T18:57:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2107530674408497496"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/vbh53w8JaC",
+          "end": 89,
+          "expanded_url": "https://x.com/luoshuyao/status/2107530674408497496/photo/1",
+          "media_key": "3_2107530267888160768",
+          "start": 66,
+          "url": "https://t.co/vbh53w8JaC"
+        },
+        {
+          "display_url": "pic.x.com/vbh53w8JaC",
+          "end": 89,
+          "expanded_url": "https://x.com/luoshuyao/status/2107530674408497496/photo/1",
+          "media_key": "3_2107530267892305920",
+          "start": 66,
+          "url": "https://t.co/vbh53w8JaC"
+        },
+        {
+          "display_url": "pic.x.com/vbh53w8JaC",
+          "end": 89,
+          "expanded_url": "https://x.com/luoshuyao/status/2107530674408497496/photo/1",
+          "media_key": "3_2107530268542472192",
+          "start": 66,
+          "url": "https://t.co/vbh53w8JaC"
+        },
+        {
+          "display_url": "pic.x.com/vbh53w8JaC",
+          "end": 89,
+          "expanded_url": "https://x.com/luoshuyao/status/2107530674408497496/photo/1",
+          "media_key": "3_2107530267888111616",
+          "start": 66,
+          "url": "https://t.co/vbh53w8JaC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107530674408497496",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2107530267888160768"
+      },
+      {
+        "media_key": "3_2107530267892305920"
+      },
+      {
+        "media_key": "3_2107530268542472192"
+      },
+      {
+        "media_key": "3_2107530267888111616"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "这活动打力竭了，特别是用了两个角色的，有难度，想单通都没办法。BOSS关想用老角色打的，时间太晚了暂时没想出优化方案只能先速通了。 https://t.co/vbh53w8JaC"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3888,
+        "media_key": "3_2107530267888160768",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT9znMrbkAAbv7s.jpg",
+        "width": 2160
+      },
+      {
+        "height": 2916,
+        "media_key": "3_2107530267892305920",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT9znMsa0AAeDf5.jpg",
+        "width": 2160
+      },
+      {
+        "height": 2916,
+        "media_key": "3_2107530268542472192",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT9znPHbkAA2G6g.jpg",
+        "width": 2160
+      },
+      {
+        "height": 2916,
+        "media_key": "3_2107530267888111616",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT9znMra0AAB-yi.jpg",
+        "width": 2160
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107530267888160768",
+            "3_2107530267892305920",
+            "3_2107530268542472192",
+            "3_2107530267888111616"
+          ]
+        },
+        "author_id": "1476546742577504265",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2107530674408497496",
+        "created_at": "2026-10-06T17:57:23.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T18:57:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107530674408497496"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/vbh53w8JaC",
+              "end": 89,
+              "expanded_url": "https://x.com/luoshuyao/status/2107530674408497496/photo/1",
+              "media_key": "3_2107530267888160768",
+              "start": 66,
+              "url": "https://t.co/vbh53w8JaC"
+            },
+            {
+              "display_url": "pic.x.com/vbh53w8JaC",
+              "end": 89,
+              "expanded_url": "https://x.com/luoshuyao/status/2107530674408497496/photo/1",
+              "media_key": "3_2107530267892305920",
+              "start": 66,
+              "url": "https://t.co/vbh53w8JaC"
+            },
+            {
+              "display_url": "pic.x.com/vbh53w8JaC",
+              "end": 89,
+              "expanded_url": "https://x.com/luoshuyao/status/2107530674408497496/photo/1",
+              "media_key": "3_2107530268542472192",
+              "start": 66,
+              "url": "https://t.co/vbh53w8JaC"
+            },
+            {
+              "display_url": "pic.x.com/vbh53w8JaC",
+              "end": 89,
+              "expanded_url": "https://x.com/luoshuyao/status/2107530674408497496/photo/1",
+              "media_key": "3_2107530267888111616",
+              "start": 66,
+              "url": "https://t.co/vbh53w8JaC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107530674408497496",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107530267888160768"
+          },
+          {
+            "media_key": "3_2107530267892305920"
+          },
+          {
+            "media_key": "3_2107530268542472192"
+          },
+          {
+            "media_key": "3_2107530267888111616"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "这活动打力竭了，特别是用了两个角色的，有难度，想单通都没办法。BOSS关想用老角色打的，时间太晚了暂时没想出优化方案只能先速通了。 https://t.co/vbh53w8JaC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-12-30T13:32:40.000Z",
+        "description": "你知道，有些鸟儿是注定不会被关在牢笼里的，它们的每一片羽毛都闪耀着自由的光辉\n提问箱：https://t.co/dIkwTmjXqR",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/luoshuyao",
+                "end": 66,
+                "expanded_url": "https://ngl.link/luoshuyao",
+                "start": 43,
+                "url": "https://t.co/dIkwTmjXqR"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/luoshuyao",
+                "end": 23,
+                "expanded_url": "https://ngl.link/luoshuyao",
+                "start": 0,
+                "url": "https://t.co/dIkwTmjXqR"
+              }
+            ]
+          }
+        },
+        "id": "1476546742577504265",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107530674408497496",
+        "name": "洛书瑶",
+        "pinned_tweet_id": "2081355076611068334",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1476546742577504265/1785074775",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076809632237125632/jlUlYtd9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1132,
+          "following_count": 276,
+          "like_count": 23726,
+          "listed_count": 3,
+          "media_count": 722,
+          "tweet_count": 6373
+        },
+        "url": "https://t.co/dIkwTmjXqR",
+        "username": "luoshuyao",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

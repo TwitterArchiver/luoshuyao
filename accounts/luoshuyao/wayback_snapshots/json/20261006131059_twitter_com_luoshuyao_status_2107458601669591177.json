@@ -1,0 +1,325 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1476546742577504265",
+    "conversation_id": "2107451677620273410",
+    "created_at": "2026-10-06T13:10:59.000Z",
+    "display_text_range": [
+      11,
+      74
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T14:10:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107458601669591177"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2022153081031733252",
+          "start": 0,
+          "username": "KHika2024"
+        }
+      ],
+      "urls": [
+        {
+          "description": "基于：Synthesizer V 夢ノ結唱 halo完整版来了喵, 视频播放量 1584050、弹幕量 654、点赞数 114230、投硬币枚数 27864、收藏人数 63038、转发人数 26373, 视频作者 活跃黑江乐, 作者简介 曾用名：活跃多语黑江乐~ fans群:913369718 欢迎来玩！一起Happy Lucky Smile Yeah！，相关视频：08年美国讽刺金曲《朋友的酒》（英语填词cover）“空城计の小曲”，哦耶耶~桃花🌺谢了有玫瑰🌹~，《AIZO》司凤版😍乙骨听完整个人都通透了，轻松新宿一串二【AI音乐】，所有人保持Q弹，ykn：众神眷恋的幻想乡，⚡91秒诠释弦卷家的实力⚡，“笑容到哪里去了呀”，🥳kkr：⚡️上岸の小曲📜八千里路明月照DJ⚡️，⚡青⚡春⚡如⚡同⚡奔⚡流⚡的⚡江⚡河⚡，⚡️‌邦友の酒⚡️‌",
+          "display_url": "b23.tv/SGn674P",
+          "end": 74,
+          "expanded_url": "https://b23.tv/SGn674P",
+          "images": [
+            {
+              "height": 630,
+              "url": "https://pbs.twimg.com/news_img/2107458603439558656/5iatCP0V?format=jpg&name=orig",
+              "width": 1120
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2107458603439558656/5iatCP0V?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 51,
+          "status": 200,
+          "title": "🥳kkr：⚡️‌朋友的酒🍺DJ 完整版⚡️‌_哔哩哔哩_bilibili",
+          "unwound_url": "https://www.bilibili.com/video/BV1hXbN6VEKV/?buvid=XUE95C1E9BB46B7139DAD1B916E56B2754AD6&from_spmid=community.public-community.0.0%2Cunited.player-video-detail.0.0&is_story_h5=false&mid=lbe0zeBLIFp1U9ohnTRdBQ%3D%3D&p=1&plat_id=116&share_from=ugc&share_medium=android&share_plat=android&share_session_id=ccb2ee0b-eeff-4b44-86fd-765a37a0a0a2&share_source=COPY&share_tag=s_i&spmid=united.player-video-detail.0.0&timestamp=1791292219&unique_k=SGn674P&up_id=16217707",
+          "url": "https://t.co/GzhCGaKUKT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107458601669591177",
+    "in_reply_to_user_id": "2022153081031733252",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107457415532994698",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@KHika2024 点击此处享受音乐👇\n【🥳kkr：⚡️‌朋友的酒🍺DJ 完整版⚡️‌-哔哩哔哩】 https://t.co/GzhCGaKUKT"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1476546742577504265",
+        "conversation_id": "2107451677620273410",
+        "created_at": "2026-10-06T13:10:59.000Z",
+        "display_text_range": [
+          11,
+          74
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T14:10:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107458601669591177"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2022153081031733252",
+              "start": 0,
+              "username": "KHika2024"
+            }
+          ],
+          "urls": [
+            {
+              "description": "基于：Synthesizer V 夢ノ結唱 halo完整版来了喵, 视频播放量 1584050、弹幕量 654、点赞数 114230、投硬币枚数 27864、收藏人数 63038、转发人数 26373, 视频作者 活跃黑江乐, 作者简介 曾用名：活跃多语黑江乐~ fans群:913369718 欢迎来玩！一起Happy Lucky Smile Yeah！，相关视频：08年美国讽刺金曲《朋友的酒》（英语填词cover）“空城计の小曲”，哦耶耶~桃花🌺谢了有玫瑰🌹~，《AIZO》司凤版😍乙骨听完整个人都通透了，轻松新宿一串二【AI音乐】，所有人保持Q弹，ykn：众神眷恋的幻想乡，⚡91秒诠释弦卷家的实力⚡，“笑容到哪里去了呀”，🥳kkr：⚡️上岸の小曲📜八千里路明月照DJ⚡️，⚡青⚡春⚡如⚡同⚡奔⚡流⚡的⚡江⚡河⚡，⚡️‌邦友の酒⚡️‌",
+              "display_url": "b23.tv/SGn674P",
+              "end": 74,
+              "expanded_url": "https://b23.tv/SGn674P",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2107458603439558656/5iatCP0V?format=jpg&name=orig",
+                  "width": 1120
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2107458603439558656/5iatCP0V?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 51,
+              "status": 200,
+              "title": "🥳kkr：⚡️‌朋友的酒🍺DJ 完整版⚡️‌_哔哩哔哩_bilibili",
+              "unwound_url": "https://www.bilibili.com/video/BV1hXbN6VEKV/?buvid=XUE95C1E9BB46B7139DAD1B916E56B2754AD6&from_spmid=community.public-community.0.0%2Cunited.player-video-detail.0.0&is_story_h5=false&mid=lbe0zeBLIFp1U9ohnTRdBQ%3D%3D&p=1&plat_id=116&share_from=ugc&share_medium=android&share_plat=android&share_session_id=ccb2ee0b-eeff-4b44-86fd-765a37a0a0a2&share_source=COPY&share_tag=s_i&spmid=united.player-video-detail.0.0&timestamp=1791292219&unique_k=SGn674P&up_id=16217707",
+              "url": "https://t.co/GzhCGaKUKT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107458601669591177",
+        "in_reply_to_user_id": "2022153081031733252",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107457415532994698",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@KHika2024 点击此处享受音乐👇\n【🥳kkr：⚡️‌朋友的酒🍺DJ 完整版⚡️‌-哔哩哔哩】 https://t.co/GzhCGaKUKT"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2022153081031733252",
+        "conversation_id": "2107451677620273410",
+        "created_at": "2026-10-06T13:06:17.000Z",
+        "display_text_range": [
+          11,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T14:06:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107457415532994698"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1476546742577504265",
+              "start": 0,
+              "username": "luoshuyao"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107457415532994698",
+        "in_reply_to_user_id": "1476546742577504265",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107451677620273410",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@luoshuyao 好诡异的洛姐姐"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-12-30T13:32:40.000Z",
+        "description": "你知道，有些鸟儿是注定不会被关在牢笼里的，它们的每一片羽毛都闪耀着自由的光辉\n提问箱：https://t.co/dIkwTmjXqR",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/luoshuyao",
+                "end": 66,
+                "expanded_url": "https://ngl.link/luoshuyao",
+                "start": 43,
+                "url": "https://t.co/dIkwTmjXqR"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/luoshuyao",
+                "end": 23,
+                "expanded_url": "https://ngl.link/luoshuyao",
+                "start": 0,
+                "url": "https://t.co/dIkwTmjXqR"
+              }
+            ]
+          }
+        },
+        "id": "1476546742577504265",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107458601669591177",
+        "name": "洛书瑶",
+        "pinned_tweet_id": "2081355076611068334",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1476546742577504265/1785074775",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076809632237125632/jlUlYtd9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1131,
+          "following_count": 276,
+          "like_count": 23718,
+          "listed_count": 3,
+          "media_count": 721,
+          "tweet_count": 6372
+        },
+        "url": "https://t.co/dIkwTmjXqR",
+        "username": "luoshuyao",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2026-02-13T03:37:28.000Z",
+        "description": "BD-II (Dep/Mixed/RC/Mel) + AnxD + OCD\n苏州/09/MTF🏳️‍⚧️\nbirth.2009.10.05\nGAHT.2026.5.11\n关联主号@Echo42es @Echog6xf\n因共鸣而聚，为热爱而行，以初心长守",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 98,
+                "start": 89,
+                "username": "Echo42es"
+              },
+              {
+                "end": 108,
+                "start": 99,
+                "username": "Echog6xf"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ax09s84751",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ax09s84751",
+                "start": 0,
+                "url": "https://t.co/PTeX0ZjBsN"
+              }
+            ]
+          }
+        },
+        "id": "2022153081031733252",
+        "is_identity_verified": false,
+        "location": "The People's Republic of China",
+        "most_recent_tweet_id": "2107457415532994698",
+        "name": "KuroHikari.",
+        "pinned_tweet_id": "2102331456915922974",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2022153081031733252/1785028949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106254888477048833/K6ZigiuU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1326,
+          "following_count": 1747,
+          "like_count": 4956,
+          "listed_count": 0,
+          "media_count": 631,
+          "tweet_count": 4560
+        },
+        "url": "https://t.co/PTeX0ZjBsN",
+        "username": "KHika2024",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1476546742577504265",
+    "conversation_id": "2102409726344778157",
+    "created_at": "2026-09-22T14:48:34.000Z",
+    "display_text_range": [
+      0,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-22T15:48:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2102409726344778157"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2102409726344778157",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "9月22日，天气：晴\n做噩梦了，梦见我回到了学校，回到了教室。老师在讲作业，我一个字都没写，一直在下面补。还好赶在她到我这边之前把空着的地方都填满了。然后老师还布置了新的作业，但是我不想做，这种强烈的抗拒感让我意识到我在做梦，然后我醒了。还好这只是梦，不用上学了，但是睡醒了，要上班。这是我在六点多到七点多做的梦，不到一个小时。做了好几个梦，其他的记不清了。断断续续的醒醒睡睡，所以睡了很久精神状态也不算好。\n今天的工作量还是很少，不知道这样的日子能持续多久。我还在熟悉新的工作内容，第二天已经几乎能独立操作了，但还不够熟练。\n下班回来还是会感到昏昏欲睡，七点多的时候半睡半醒的靠在床头，过了半个小时才稍微清醒一点。其他好像没有什么事情了，工作上的事情暂时不想说太多。"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "9月22日，天气：晴"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1476546742577504265",
+        "conversation_id": "2102409726344778157",
+        "created_at": "2026-09-22T14:48:34.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-22T15:48:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2102409726344778157"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2102409726344778157",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "9月22日，天气：晴\n做噩梦了，梦见我回到了学校，回到了教室。老师在讲作业，我一个字都没写，一直在下面补。还好赶在她到我这边之前把空着的地方都填满了。然后老师还布置了新的作业，但是我不想做，这种强烈的抗拒感让我意识到我在做梦，然后我醒了。还好这只是梦，不用上学了，但是睡醒了，要上班。这是我在六点多到七点多做的梦，不到一个小时。做了好几个梦，其他的记不清了。断断续续的醒醒睡睡，所以睡了很久精神状态也不算好。\n今天的工作量还是很少，不知道这样的日子能持续多久。我还在熟悉新的工作内容，第二天已经几乎能独立操作了，但还不够熟练。\n下班回来还是会感到昏昏欲睡，七点多的时候半睡半醒的靠在床头，过了半个小时才稍微清醒一点。其他好像没有什么事情了，工作上的事情暂时不想说太多。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "9月22日，天气：晴"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-12-30T13:32:40.000Z",
+        "description": "你知道，有些鸟儿是注定不会被关在牢笼里的，它们的每一片羽毛都闪耀着自由的光辉\n提问箱：https://t.co/dIkwTmjXqR",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/luoshuyao",
+                "end": 66,
+                "expanded_url": "https://ngl.link/luoshuyao",
+                "start": 43,
+                "url": "https://t.co/dIkwTmjXqR"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/luoshuyao",
+                "end": 23,
+                "expanded_url": "https://ngl.link/luoshuyao",
+                "start": 0,
+                "url": "https://t.co/dIkwTmjXqR"
+              }
+            ]
+          }
+        },
+        "id": "1476546742577504265",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2102409726344778157",
+        "name": "洛书瑶",
+        "pinned_tweet_id": "2081355076611068334",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1476546742577504265/1785074775",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076809632237125632/jlUlYtd9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1137,
+          "following_count": 274,
+          "like_count": 23373,
+          "listed_count": 3,
+          "media_count": 709,
+          "tweet_count": 6254
+        },
+        "url": "https://t.co/dIkwTmjXqR",
+        "username": "luoshuyao",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

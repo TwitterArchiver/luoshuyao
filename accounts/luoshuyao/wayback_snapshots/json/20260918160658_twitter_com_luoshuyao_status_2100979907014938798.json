@@ -1,0 +1,336 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1476546742577504265",
+    "conversation_id": "2100964519526985831",
+    "created_at": "2026-09-18T16:06:58.000Z",
+    "display_text_range": [
+      16,
+      71
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-18T17:06:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2100979907014938798"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1303335410609790976",
+          "start": 0,
+          "username": "Rococo90933671"
+        }
+      ],
+      "urls": [
+        {
+          "description": "求助！ 猫一直响是怎么回事？动画：御手洗板蓝根配音：@云生s 角色渲染：@小峰峰哥l / 小二今天吃啥啊打光：御手洗板蓝根模型：miHoYo / 观海 / 葵岚, 视频播放量 2499212、弹幕量 824、点赞数 307903、投硬币枚数 50427、收藏人数 129148、转发人数 16503, 视频作者 御手洗板蓝根, 作者简介 慢更ing…，相关视频：明天不上班！，月 全 食，我可以...摸一摸吗，咪到你了？，这有两个____ ____！！！，桑多涅 クリームソーダとシャンデリア【原神MMD】，不要走喵，多托雷 快来陪我抽根华子吧~，对于这种关系，我们不称呼为同事，称呼为（，【原神meme】谁家木偶猫猫跑出来了？！",
+          "display_url": "b23.tv/lbhjCs5",
+          "end": 71,
+          "expanded_url": "https://b23.tv/lbhjCs5",
+          "images": [
+            {
+              "height": 630,
+              "url": "https://pbs.twimg.com/news_img/2100979911540518912/yf6zYV3e?format=jpg&name=orig",
+              "width": 1120
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2100979911540518912/yf6zYV3e?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 48,
+          "status": 200,
+          "title": "拍摄事故吗...小猫，允许哈气！_哔哩哔哩_bilibili",
+          "unwound_url": "https://www.bilibili.com/video/BV1dEKq67EUr/?buvid=XUE95C1E9BB46B7139DAD1B916E56B2754AD6&from_spmid=search.search-result.0.0&is_story_h5=false&mid=lbe0zeBLIFp1U9ohnTRdBQ%3D%3D&p=1&plat_id=116&share_from=ugc&share_medium=android&share_plat=android&share_session_id=3e8df2bf-5f5b-4be6-9694-14739308f8f2&share_source=COPY&share_tag=s_i&spmid=united.player-video-detail.0.0&timestamp=1789747591&unique_k=lbhjCs5&up_id=3546714893978589",
+          "url": "https://t.co/MRcfZRDcqn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2100979907014938798",
+    "in_reply_to_user_id": "1303335410609790976",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2100964519526985831",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Rococo90933671 这是表情出处：\n【拍摄事故吗...小猫，允许哈气！-哔哩哔哩】 https://t.co/MRcfZRDcqn"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 717,
+        "media_key": "3_2100964507933933568",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSggFq0bAAAASEs.jpg",
+        "width": 654
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1476546742577504265",
+        "conversation_id": "2100964519526985831",
+        "created_at": "2026-09-18T16:06:58.000Z",
+        "display_text_range": [
+          16,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-18T17:06:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2100979907014938798"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1303335410609790976",
+              "start": 0,
+              "username": "Rococo90933671"
+            }
+          ],
+          "urls": [
+            {
+              "description": "求助！ 猫一直响是怎么回事？动画：御手洗板蓝根配音：@云生s 角色渲染：@小峰峰哥l / 小二今天吃啥啊打光：御手洗板蓝根模型：miHoYo / 观海 / 葵岚, 视频播放量 2499212、弹幕量 824、点赞数 307903、投硬币枚数 50427、收藏人数 129148、转发人数 16503, 视频作者 御手洗板蓝根, 作者简介 慢更ing…，相关视频：明天不上班！，月 全 食，我可以...摸一摸吗，咪到你了？，这有两个____ ____！！！，桑多涅 クリームソーダとシャンデリア【原神MMD】，不要走喵，多托雷 快来陪我抽根华子吧~，对于这种关系，我们不称呼为同事，称呼为（，【原神meme】谁家木偶猫猫跑出来了？！",
+              "display_url": "b23.tv/lbhjCs5",
+              "end": 71,
+              "expanded_url": "https://b23.tv/lbhjCs5",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2100979911540518912/yf6zYV3e?format=jpg&name=orig",
+                  "width": 1120
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2100979911540518912/yf6zYV3e?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 48,
+              "status": 200,
+              "title": "拍摄事故吗...小猫，允许哈气！_哔哩哔哩_bilibili",
+              "unwound_url": "https://www.bilibili.com/video/BV1dEKq67EUr/?buvid=XUE95C1E9BB46B7139DAD1B916E56B2754AD6&from_spmid=search.search-result.0.0&is_story_h5=false&mid=lbe0zeBLIFp1U9ohnTRdBQ%3D%3D&p=1&plat_id=116&share_from=ugc&share_medium=android&share_plat=android&share_session_id=3e8df2bf-5f5b-4be6-9694-14739308f8f2&share_source=COPY&share_tag=s_i&spmid=united.player-video-detail.0.0&timestamp=1789747591&unique_k=lbhjCs5&up_id=3546714893978589",
+              "url": "https://t.co/MRcfZRDcqn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2100979907014938798",
+        "in_reply_to_user_id": "1303335410609790976",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2100964519526985831",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Rococo90933671 这是表情出处：\n【拍摄事故吗...小猫，允许哈气！-哔哩哔哩】 https://t.co/MRcfZRDcqn"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2100964507933933568"
+          ]
+        },
+        "author_id": "1303335410609790976",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2100964519526985831",
+        "created_at": "2026-09-18T15:05:50.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-18T16:05:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2100964519526985831"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/l7jjZ6Y4tt",
+              "end": 35,
+              "expanded_url": "https://x.com/Rococo90933671/status/2100964519526985831/photo/1",
+              "media_key": "3_2100964507933933568",
+              "start": 12,
+              "url": "https://t.co/l7jjZ6Y4tt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2100964519526985831",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2100964507933933568"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 120,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "这个表情真的莫名好萌啊 https://t.co/l7jjZ6Y4tt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-12-30T13:32:40.000Z",
+        "description": "你知道，有些鸟儿是注定不会被关在牢笼里的，它们的每一片羽毛都闪耀着自由的光辉\n提问箱：https://t.co/dIkwTmjXqR",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/luoshuyao",
+                "end": 66,
+                "expanded_url": "https://ngl.link/luoshuyao",
+                "start": 43,
+                "url": "https://t.co/dIkwTmjXqR"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/luoshuyao",
+                "end": 23,
+                "expanded_url": "https://ngl.link/luoshuyao",
+                "start": 0,
+                "url": "https://t.co/dIkwTmjXqR"
+              }
+            ]
+          }
+        },
+        "id": "1476546742577504265",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2100979907014938798",
+        "name": "洛书瑶",
+        "pinned_tweet_id": "2081355076611068334",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1476546742577504265/1785074775",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076809632237125632/jlUlYtd9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1124,
+          "following_count": 275,
+          "like_count": 23161,
+          "listed_count": 3,
+          "media_count": 702,
+          "tweet_count": 6183
+        },
+        "url": "https://t.co/dIkwTmjXqR",
+        "username": "luoshuyao",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-09-08T14:12:46.000Z",
+        "description": "24岁，但不是学生，因为本科已退学。十七年war3玩家、语言爱好者，梦想是成为polyglot。椎名林檎を愛する。互fo可以私信来要，别藏着掖着，想和大家交朋友哦。不会屏蔽任何人，因为没有这种习惯。Langues: 🇬🇧🇯🇵🇫🇷。大狐帝国为十多年前的初中时代作为历史爱好者的自创设定",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/rococo90933671",
+                "end": 23,
+                "expanded_url": "https://ngl.link/rococo90933671",
+                "start": 0,
+                "url": "https://t.co/FNHXVrsXJh"
+              }
+            ]
+          }
+        },
+        "id": "1303335410609790976",
+        "is_identity_verified": false,
+        "location": "IP属地：大狐京师文华殿",
+        "most_recent_tweet_id": "2100972792208556345",
+        "name": "大狐帝国史官邹智萱（笔名段歌文）",
+        "pinned_tweet_id": "2084662210375344389",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1303335410609790976/1756193334",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1960243028746280960/c3BZrJmy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14663,
+          "following_count": 3276,
+          "like_count": 51222,
+          "listed_count": 47,
+          "media_count": 5516,
+          "tweet_count": 27260
+        },
+        "url": "https://t.co/FNHXVrsXJh",
+        "username": "Rococo90933671",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

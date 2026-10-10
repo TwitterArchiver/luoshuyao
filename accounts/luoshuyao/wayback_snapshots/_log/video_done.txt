@@ -112,3 +112,8 @@ https://video.twimg.com/amplify_video/2100281534519681024/vid/avc1/384x854/V3qSV
 https://video.twimg.com/amplify_video/2100637760726126592/vid/avc1/576x1280/tvsB7N3mtHmCZpQE.mp4
 https://video.twimg.com/amplify_video/2094477545475354624/vid/avc1/1022x1150/v4kO8jnVljuoJlDi.mp4
 https://video.twimg.com/amplify_video/2096089690428551168/vid/avc1/1244x944/QbckD5JljNsA8aQe.mp4
+https://video.twimg.com/tweet_video/HT8sD_vaEAAHTkq.mp4
+https://video.twimg.com/tweet_video/HSpcJcJaEAA1fZQ.mp4
+https://video.twimg.com/amplify_video/2101693623532163072/vid/avc1/1170x1600/91OXS1y2_8U-4rbo.mp4
+https://video.twimg.com/amplify_video/2106760671631384576/vid/avc1/864x1920/R0az2DPy75ELqDAT.mp4
+https://video.twimg.com/tweet_video/HT8sD_naAAAvkMn.mp4
